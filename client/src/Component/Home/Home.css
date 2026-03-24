@@ -1,0 +1,246 @@
+body {
+  background: #f0f2f5;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Sidebar user list */
+
+.chat-user {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-bottom: 1px solid #ddd;
+}
+
+.chat-user:hover {
+  background: #e9edef;
+}
+
+.bg-primary {
+  background-color: #0d6efd !important;
+  color: white !important;
+}
+
+/* Chat area */
+
+.chat-body {
+  background: #efeae2;
+  overflow-y: auto;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Messages */
+.message {
+  display: inline-block;
+  max-width: 260px;
+  padding: 6px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  font-size: 16px;
+  word-wrap: break-word;
+
+}
+
+.group-icon {
+  width: 40px;
+  height: 40px;
+  background: #e4e6eb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: #555;
+}
+
+.chat-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+.sent {
+  background: #d9fdd3;
+  align-self: flex-end;
+}
+
+.received {
+  background: white;
+  align-self: flex-start;
+}
+
+
+/* Cursor */
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* Chat layout */
+
+.col-md-9.d-flex.flex-column.p-0 {
+  height: 100vh;
+}
+
+.chat-body.flex-grow-1.p-3 {
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+/* Scrollbar */
+
+.chat-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-body::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.15);
+  border-radius: 3px;
+}
+
+.chat-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.no-chat-selected {
+  color: #666;
+  font-family: Arial, sans-serif;
+}
+
+/* ============================= */
+/* WhatsApp Style Chat Header */
+/* ============================= */
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+}
+
+.chat-header h6 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Call icons */
+
+.call-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.call-icons svg {
+  font-size: 20px;
+  cursor: pointer;
+  color: #54656f;
+}
+
+.call-icons svg:hover {
+  color: #111;
+}
+
+/* ============================= */
+/* Video Call Area */
+/* ============================= */
+
+.video-area {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 10px;
+}
+
+.video-area video {
+  width: 200px;
+  border-radius: 10px;
+  background: black;
+}
+
+/* Incoming call */
+
+.incoming-call {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.call-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+}
+
+.remote-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.local-video {
+  position: absolute;
+  bottom: 100px;
+  right: 20px;
+  width: 150px;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 2px solid white;
+}
+
+/* 🔥 CONTROLS LINE */
+.call-controls {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* NORMAL BUTTON */
+.control-btn {
+  background: #2c2c2c;
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* END CALL BUTTON */
+.end-call-btn {
+  background: #ff3b30;
+  border: none;
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-item {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.menu-item:hover {
+  background: #2a3942;
+}
